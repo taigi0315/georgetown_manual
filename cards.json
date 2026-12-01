@@ -4454,10 +4454,245 @@
       "id": "news",
       "category": "news",
       "title": "📰 Georgetown News",
-      "intro": "Refreshed Nov 23, 2026. Plan ahead through Jan 21, 2027: four advance picks cover Dec 12–21 and Jan 8–18, including live music and IKKiCON’s anime/gaming weekend. Near-term space stays focused on Georgetown’s Square lighting, Christmas Stroll and the Waco Homestead Fair. Forecasts are current only for Thanksgiving-weekend outdoor plans.",
+      "intro": "Refreshed Dec 1, 2026. This weekend’s Georgetown Christmas Stroll includes parking, closures and a current weather outlook. Plan ahead for downtown holiday dining, live orchestra, a free car meet, the Palace musical, January anime and gaming, and a live strings concert in Georgetown.",
       "cards": [
         {
+          "verified": "2026-12",
+          "expires": "2026-12-06",
+          "image": "images/news_community.jpg",
+          "title": "Georgetown Christmas Stroll — Parade and Downtown Closures",
+          "brief": "Free downtown holiday celebration; Saturday parade begins at 10 AM.",
+          "tags": [
+            {
+              "type": "family",
+              "label": "Family"
+            },
+            {
+              "type": "harang",
+              "label": "Harang"
+            },
+            {
+              "type": "haneul",
+              "label": "Haneul"
+            }
+          ],
+          "previewMeta": {
+            "icon": "time",
+            "text": "Fri Dec 4 · 4–9:30 PM; Sat Dec 5 · 10 AM–9:30 PM; Sun Dec 6 · 10 AM–4 PM"
+          },
+          "meta": [
+            {
+              "icon": "location",
+              "text": "Historic Downtown Square, 710 S Main St, Georgetown, TX 78626"
+            },
+            {
+              "icon": "drive",
+              "text": "Drive: ~10–15 min (approximate; allow for traffic)"
+            },
+            {
+              "icon": "time",
+              "text": "Fri Dec 4 · 4–9:30 PM; Sat Dec 5 · 10 AM–9:30 PM; Sun Dec 6 · 10 AM–4 PM"
+            },
+            {
+              "icon": "cost",
+              "text": "Cost: Free admission; food and purchases extra."
+            },
+            {
+              "icon": "info",
+              "text": "Weather — downtown Georgetown, checked Dec 1: Friday sunny with a high near 83°F. Saturday around 77°F with showers and a thunderstorm possible. Sunday around 79°F with a chance of morning rain. Recheck before heading out."
+            }
+          ],
+          "desc": "Holiday music, Santa’s Village, family activities and more than 200 vendors. Downtown street closures begin early Friday; use the organizer’s parking map and allow extra time for Saturday’s parade.",
+          "links": [
+            {
+              "href": "https://www.dgagtx.org/Christmas-Stroll-Guests",
+              "label": "Stroll schedule"
+            },
+            {
+              "href": "https://dgagtx.org/Parking-%26-Street-Closures",
+              "label": "Parking and street closures"
+            }
+          ]
+        },
+        {
+          "verified": "2026-12",
+          "expires": "2026-12-30",
+          "image": "images/news_community.jpg",
+          "title": "Encantada — Holiday Igloo Dining",
+          "brief": "Reserve a decorated dining igloo downtown through Dec 30.",
+          "tags": [
+            {
+              "type": "family",
+              "label": "Family"
+            }
+          ],
+          "previewMeta": {
+            "icon": "time",
+            "text": "Dec 1–30 · 4, 6 or 8 PM"
+          },
+          "meta": [
+            {
+              "icon": "location",
+              "text": "Encantada Cocina + Cantina, 205 W 2nd St, Georgetown"
+            },
+            {
+              "icon": "time",
+              "text": "Dec 1–30 · 4, 6 or 8 PM"
+            },
+            {
+              "icon": "cost",
+              "text": "$50 per adult and $35 per child 12 or under. Ticket cost is applied to the final bill."
+            },
+            {
+              "icon": "info",
+              "text": "Weather — Georgetown Dec 4–6: Saturday showers or a thunderstorm are possible. For dates beyond the forecast window, check closer to your reservation."
+            }
+          ],
+          "desc": "Book a private holiday-themed dining slot and check available times before heading downtown.",
+          "links": [
+            {
+              "href": "https://encantadagtx.com/events",
+              "label": "Restaurant events and booking"
+            }
+          ]
+        },
+        {
           "verified": "2026-11",
+          "expires": "2026-12-16",
+          "image": "images/news_arts.jpg",
+          "title": "Elf in Concert — Movie With Live Orchestra",
+          "brief": "A familiar family movie with the Austin Symphony playing the score live.",
+          "tags": [
+            {
+              "type": "family",
+              "label": "Family"
+            },
+            {
+              "type": "harang",
+              "label": "Harang"
+            },
+            {
+              "type": "haneul",
+              "label": "Haneul"
+            }
+          ],
+          "previewMeta": {
+            "icon": "time",
+            "text": "Tue–Wed Dec 15–16 · 7:30 PM"
+          },
+          "meta": [
+            {
+              "icon": "location",
+              "text": "Dell Hall, Long Center for the Performing Arts, Austin, TX"
+            },
+            {
+              "icon": "drive",
+              "text": "Drive: ~50–65 min (approximate; allow for traffic)"
+            },
+            {
+              "icon": "time",
+              "text": "Tue–Wed Dec 15–16 · 7:30 PM"
+            },
+            {
+              "icon": "cost",
+              "text": "Cost: Reserved seats; check current availability and fees."
+            }
+          ],
+          "desc": "An approachable orchestra outing for Harang’s music interest, with the full film projected above the musicians. Both performances start at 7:30 PM, so plan for a late school-night return; no purchase deadline is confirmed.",
+          "links": [
+            {
+              "href": "https://my.austinsymphony.org/1235",
+              "label": "Official details & tickets"
+            }
+          ],
+          "featured": true
+        },
+        {
+          "verified": "2026-12",
+          "expires": "2026-12-19",
+          "image": "images/news_community.jpg",
+          "title": "Pistons on the Square — Free Saturday Car Meet",
+          "brief": "Classic cars, muscle cars and motorcycles downtown on Dec 19.",
+          "tags": [
+            {
+              "type": "family",
+              "label": "Family"
+            }
+          ],
+          "previewMeta": {
+            "icon": "time",
+            "text": "Sat Dec 19 · 8–10 AM"
+          },
+          "meta": [
+            {
+              "icon": "location",
+              "text": "Historic Downtown Square, Georgetown"
+            },
+            {
+              "icon": "time",
+              "text": "Sat Dec 19 · 8–10 AM"
+            },
+            {
+              "icon": "cost",
+              "text": "Free"
+            },
+            {
+              "icon": "info",
+              "text": "Weather — downtown Georgetown Dec 19: too far out for a reliable forecast."
+            }
+          ],
+          "desc": "An early-morning outdoor show for a short family outing. Check the organizer calendar for any changes before leaving.",
+          "links": [
+            {
+              "href": "https://www.dgagtx.org/events",
+              "label": "Official details"
+            }
+          ]
+        },
+        {
+          "verified": "2026-12",
+          "expires": "2026-12-30",
+          "image": "images/news_events.jpg",
+          "title": "A Wonderful Life — Added Dec 27 Show at the Palace",
+          "brief": "The Georgetown Palace added a Sunday evening performance of its holiday musical.",
+          "tags": [
+            {
+              "type": "family",
+              "label": "Family"
+            },
+            {
+              "type": "harang",
+              "label": "Harang"
+            }
+          ],
+          "previewMeta": {
+            "icon": "time",
+            "text": "Through Dec 30 · added Sun Dec 27 at 7:30 PM"
+          },
+          "meta": [
+            {
+              "icon": "location",
+              "text": "Historic Springer Stage, 810 S Austin Ave, Georgetown"
+            },
+            {
+              "icon": "time",
+              "text": "Through Dec 30 · added Sun Dec 27 at 7:30 PM"
+            },
+            {
+              "icon": "cost",
+              "text": "Ticketed. Check availability and pricing by performance."
+            }
+          ],
+          "desc": "The musical runs through Dec 30. Use the theatre’s ticket listing to compare the added show with other remaining dates.",
+          "links": [
+            {
+              "href": "https://www.georgetownpalace.org/",
+              "label": "Official details"
+            }
+          ]
+        },
+        {
+          "verified": "2026-12",
           "expires": "2027-01-10",
           "image": "images/news_events.jpg",
           "title": "IKKiCON — Plan January Anime & Gaming Now",
@@ -4512,270 +4747,11 @@
           "featured": true
         },
         {
-          "verified": "2026-11",
-          "expires": "2026-12-16",
-          "image": "images/news_arts.jpg",
-          "title": "Elf in Concert — Movie With Live Orchestra",
-          "brief": "A familiar family movie with the Austin Symphony playing the score live.",
-          "tags": [
-            {
-              "type": "family",
-              "label": "Family"
-            },
-            {
-              "type": "harang",
-              "label": "Harang"
-            },
-            {
-              "type": "haneul",
-              "label": "Haneul"
-            }
-          ],
-          "previewMeta": {
-            "icon": "time",
-            "text": "Tue–Wed Dec 15–16 · 7:30 PM"
-          },
-          "meta": [
-            {
-              "icon": "location",
-              "text": "Dell Hall, Long Center for the Performing Arts, Austin, TX"
-            },
-            {
-              "icon": "drive",
-              "text": "Drive: ~50–65 min (approximate; allow for traffic)"
-            },
-            {
-              "icon": "time",
-              "text": "Tue–Wed Dec 15–16 · 7:30 PM"
-            },
-            {
-              "icon": "cost",
-              "text": "Cost: Reserved seats; check current availability and fees."
-            }
-          ],
-          "desc": "An approachable orchestra outing for Harang’s music interest, with the full film projected above the musicians. Both performances start at 7:30 PM, so plan for a late school-night return; no purchase deadline is confirmed.",
-          "links": [
-            {
-              "href": "https://my.austinsymphony.org/1235",
-              "label": "Official details & tickets"
-            }
-          ],
-          "featured": true
-        },
-        {
-          "verified": "2026-11",
-          "expires": "2026-12-13",
-          "image": "images/news_arts.jpg",
-          "title": "A Charlie Brown Christmas — Sunday Live Music",
-          "brief": "Vince Guaraldi’s holiday music performed by Austin Chamber Music Center.",
-          "tags": [
-            {
-              "type": "family",
-              "label": "Family"
-            },
-            {
-              "type": "harang",
-              "label": "Harang"
-            },
-            {
-              "type": "haneul",
-              "label": "Haneul"
-            }
-          ],
-          "previewMeta": {
-            "icon": "time",
-            "text": "Sun Dec 13 · 4 PM"
-          },
-          "meta": [
-            {
-              "icon": "location",
-              "text": "Bass Concert Hall, University of Texas, Austin, TX"
-            },
-            {
-              "icon": "drive",
-              "text": "Drive: ~45–60 min (approximate; allow for traffic)"
-            },
-            {
-              "icon": "time",
-              "text": "Sun Dec 13 · 4 PM"
-            },
-            {
-              "icon": "cost",
-              "text": "Cost: Ticketed; confirm current seat prices and parking."
-            }
-          ],
-          "desc": "A Sunday afternoon concert offers an easier family schedule than a late weekday show. This is a live music performance rather than a promise of a film screening; book through the venue, with no confirmed advance-sales deadline.",
-          "links": [
-            {
-              "href": "https://texasperformingarts.org/event/acmc-charlie-brown-christmas/",
-              "label": "Official details & tickets"
-            }
-          ]
-        },
-        {
-          "verified": "2026-11",
-          "expires": "2026-12-21",
-          "image": "images/news_arts.jpg",
-          "title": "Armadillo Christmas Bazaar — Art, Gifts & Live Music",
-          "brief": "Choose a December date now; children 12 and under enter free.",
-          "tags": [
-            {
-              "type": "family",
-              "label": "Family"
-            },
-            {
-              "type": "harang",
-              "label": "Harang"
-            },
-            {
-              "type": "haneul",
-              "label": "Haneul"
-            }
-          ],
-          "previewMeta": {
-            "icon": "time",
-            "text": "Dec 12–21 · hours vary by day"
-          },
-          "meta": [
-            {
-              "icon": "location",
-              "text": "Palmer Events Center, 900 Barton Springs Rd, Austin, TX"
-            },
-            {
-              "icon": "drive",
-              "text": "Drive: ~50–65 min (approximate; allow for traffic)"
-            },
-            {
-              "icon": "time",
-              "text": "Dec 12–21 · hours vary by day"
-            },
-            {
-              "icon": "cost",
-              "text": "Cost: Adults ticketed; kids 12 & under free; parking extra."
-            }
-          ],
-          "desc": "An indoor mix of artist stalls and daily live performances makes this a flexible music-and-shopping outing. Check the daily artist schedule and current ticket total before choosing a day; no confirmed purchase deadline.",
-          "links": [
-            {
-              "href": "https://armadillobazaar.com/info/",
-              "label": "Official details & tickets"
-            }
-          ]
-        },
-        {
-          "verified": "2026-11",
-          "expires": "2026-12-06",
-          "image": "images/news_community.jpg",
-          "title": "Georgetown Christmas Stroll — Save Dec 4–6",
-          "brief": "Free downtown holiday celebration; Saturday parade begins at 10 AM.",
-          "tags": [
-            {
-              "type": "family",
-              "label": "Family"
-            },
-            {
-              "type": "harang",
-              "label": "Harang"
-            },
-            {
-              "type": "haneul",
-              "label": "Haneul"
-            }
-          ],
-          "previewMeta": {
-            "icon": "time",
-            "text": "Fri Dec 4 · 4–9:30 PM; Sat Dec 5 · 10 AM–9:30 PM; Sun Dec 6 · 10 AM–4 PM"
-          },
-          "meta": [
-            {
-              "icon": "location",
-              "text": "Historic Downtown Square, 710 S Main St, Georgetown, TX 78626"
-            },
-            {
-              "icon": "drive",
-              "text": "Drive: ~10–15 min (approximate; allow for traffic)"
-            },
-            {
-              "icon": "time",
-              "text": "Fri Dec 4 · 4–9:30 PM; Sat Dec 5 · 10 AM–9:30 PM; Sun Dec 6 · 10 AM–4 PM"
-            },
-            {
-              "icon": "cost",
-              "text": "Cost: Free admission; food and purchases extra."
-            },
-            {
-              "icon": "info",
-              "text": "Weather — Georgetown Dec 4–6: beyond the current reliable forecast window; recheck closer to the event."
-            }
-          ],
-          "desc": "Holiday music, Santa’s Village, family activities and more than 200 vendors. Downtown street closures begin early Friday; use the organizer’s parking map and allow extra time for Saturday’s parade.",
-          "links": [
-            {
-              "href": "https://www.dgagtx.org/events",
-              "label": "Official details & tickets"
-            }
-          ]
-        },
-        {
-          "verified": "2026-11",
-          "expires": "2026-11-27",
-          "image": "images/news_city.jpg",
-          "title": "25th Lighting of the Square — Friday After Thanksgiving",
-          "brief": "Entertainment starts 5:30 PM; courthouse lights switch on about 6 PM.",
-          "tags": [
-            {
-              "type": "family",
-              "label": "Family"
-            },
-            {
-              "type": "harang",
-              "label": "Harang"
-            },
-            {
-              "type": "haneul",
-              "label": "Haneul"
-            }
-          ],
-          "previewMeta": {
-            "icon": "time",
-            "text": "Fri Nov 27 · entertainment 5:30–6:30 PM"
-          },
-          "meta": [
-            {
-              "icon": "location",
-              "text": "East courthouse steps, 710 S Main St, Georgetown, TX 78626"
-            },
-            {
-              "icon": "drive",
-              "text": "Drive: ~10–15 min (approximate; allow for traffic)"
-            },
-            {
-              "icon": "time",
-              "text": "Fri Nov 27 · entertainment 5:30–6:30 PM"
-            },
-            {
-              "icon": "cost",
-              "text": "Cost: Free; Santa photos 6:30–8 PM accept toy or monetary donation."
-            },
-            {
-              "icon": "info",
-              "text": "Weather — Georgetown Fri Nov 27: plenty of sunshine, high 64°F / low 41°F (checked Nov 23). Bring a warmer layer for the evening lighting."
-            }
-          ],
-          "desc": "A simple close-to-home holiday kickoff with carolers and late downtown shopping. Santa photos follow inside the courthouse, entering from Eighth Street; bring layers for the evening.",
-          "links": [
-            {
-              "href": "https://www.dgagtx.org/events",
-              "label": "Official details & tickets"
-            }
-          ]
-        },
-        {
-          "verified": "2026-11",
-          "expires": "2026-11-29",
+          "verified": "2026-12",
+          "expires": "2027-01-15",
           "image": "images/news_events.jpg",
-          "title": "Homestead Fair — Thanksgiving Weekend in Waco",
-          "brief": "Hands-on crafts, farm animals, demonstrations, food and live music.",
+          "title": "Willie Afterdark — Live Strings in Georgetown",
+          "brief": "Hear Western swing arrangements with cello, violin and guitar on Jan 15.",
           "tags": [
             {
               "type": "family",
@@ -4784,48 +4760,36 @@
             {
               "type": "harang",
               "label": "Harang"
-            },
-            {
-              "type": "haneul",
-              "label": "Haneul"
             }
           ],
           "previewMeta": {
             "icon": "time",
-            "text": "Fri–Sat Nov 27–28 · 9 AM–9 PM; Sun Nov 29 · noon–5 PM"
+            "text": "Fri Jan 15, 2027 · 7–8:30 PM"
           },
           "meta": [
             {
               "icon": "location",
-              "text": "Homestead Heritage, Waco, TX"
-            },
-            {
-              "icon": "drive",
-              "text": "Drive: ~1 hr 40 min (approximate; allow for traffic)"
+              "text": "Alma Thomas Theater, Southwestern University, Georgetown"
             },
             {
               "icon": "time",
-              "text": "Fri–Sat Nov 27–28 · 9 AM–9 PM; Sun Nov 29 · noon–5 PM"
+              "text": "Fri Jan 15, 2027 · 7–8:30 PM"
             },
             {
               "icon": "cost",
-              "text": "Cost: Free admission; one vehicle parking pass required. $28 advance parking through Nov 26; listed regular price $35. Activities/food extra."
-            },
-            {
-              "icon": "info",
-              "text": "Weather — Waco: Fri Nov 27 mostly sunny 63°F/39°F; Sat Nov 28 sunny 69°F/49°F; Sun Nov 29 mostly sunny 74°F/51°F (checked Nov 23)."
+              "text": "Ticketed. Check current pricing and availability."
             }
           ],
-          "desc": "A longer day trip with practical making activities and Friday/Saturday choir and orchestra performances. Reserve the vehicle pass rather than assuming free admission includes parking.",
+          "desc": "Will Taylor and Strings Attached perform arrangements inspired by Willie Nelson and Bob Wills. The organizer recommends ages 13 and up, with an adult required for attendees under 16.",
           "links": [
             {
-              "href": "https://www.homesteadfair.com/",
-              "label": "Official details & tickets"
+              "href": "https://www.eventbrite.com/e/willie-afterdark-georgetown-alma-thomas-theater-tickets-2003071409507",
+              "label": "Organizer tickets"
             }
           ]
         }
       ],
-      "staleAfter": "2026-12-04"
+      "staleAfter": "2026-12-12"
     }
   ]
 }
